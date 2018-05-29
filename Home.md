@@ -6,3 +6,4 @@
   * Expressions
     * [[Overview|Expression-Overview]]
     * [[Functions|Functions]]
+  * [[Report Properties|Report Properties]]
