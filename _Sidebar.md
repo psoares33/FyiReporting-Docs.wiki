@@ -17,3 +17,5 @@
     * [[Textbox|Textbox]]
 * Designer
   * [[Overview|Designer Overview]]
+  * How do I?
+    * [[Create a New Report|Designer Howto NewReport]]
