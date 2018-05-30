@@ -20,3 +20,5 @@ This documentation recovers what was in the original site http://www.FyiReportin
     * [[Textbox|Textbox]]
 * Designer
   * [[Overview|Designer Overview]]
+  * How do I?
+    * [[Create a New Report|Designer Howto NewReport]]
