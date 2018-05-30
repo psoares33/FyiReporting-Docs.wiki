@@ -18,3 +18,5 @@ This documentation recovers what was in the original site http://www.FyiReportin
     * [[Subreport|Subreport]]
     * [[Table|Table]]
     * [[Textbox|Textbox]]
+* Designer
+  * [[Overview|Designer Overview]]
