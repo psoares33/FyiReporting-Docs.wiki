@@ -19,3 +19,7 @@
   * [[Overview|Designer Overview]]
   * How do I?
     * [[Create a New Report|Designer Howto NewReport]]
+    * [[Create a Table|Designer Howto CreateTable]]
+    * [[Graph Data|Designer Howto GraphData]]
+    * [[Cross Tabulate Data|Designer Howto CreateMatrix]]
+    * [[Do Labels|Designer Howto CreateLabels]]
