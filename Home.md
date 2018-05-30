@@ -9,3 +9,12 @@ This documentation recovers what was in the original site http://www.FyiReportin
     * [[Overview|Expression-Overview]]
     * [[Functions|Functions]]
   * [[Report Properties|Report Properties]]
+  * Report Items
+    * [[Chart|Chart]]
+    * [[Image|Image]]
+    * [[List|List]]
+    * [[Matrix|Matrix]]
+    * [[Rectangle|Rectangle]]
+    * [[Subreport|Subreport]]
+    * [[Table|Table]]
+    * [[Textbox|Textbox]]
