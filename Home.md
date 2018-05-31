@@ -26,3 +26,4 @@ This documentation recovers what was in the original site http://www.FyiReportin
     * [[Graph Data|Designer Howto GraphData]]
     * [[Cross Tabulate Data|Designer Howto CreateMatrix]]
     * [[Do Labels|Designer Howto CreateLabels]]
+  * [[Options|Designer Options]]
