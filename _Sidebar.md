@@ -24,3 +24,4 @@
     * [[Cross Tabulate Data|Designer Howto CreateMatrix]]
     * [[Do Labels|Designer Howto CreateLabels]]
   * [[Options|Designer Options]]
+  * [[Menus|Designer Menus]]
