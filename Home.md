@@ -28,3 +28,4 @@ This documentation recovers what was in the original site http://www.FyiReportin
     * [[Do Labels|Designer Howto CreateLabels]]
   * [[Options|Designer Options]]
   * [[Menus|Designer Menus]]
+  * [[Error Handling|Designer ErrorHandling]]
