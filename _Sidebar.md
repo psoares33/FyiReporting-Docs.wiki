@@ -25,3 +25,4 @@
     * [[Do Labels|Designer Howto CreateLabels]]
   * [[Options|Designer Options]]
   * [[Menus|Designer Menus]]
+  * [[Error Handling|Designer ErrorHandling]]
