@@ -1,0 +1,146 @@
+<html>
+<head>
+<script language="javascript">
+var SORT_INDEX;
+var SORT_DIR;
+function sort_getInnerText(element) {
+	if (typeof element == 'string') return element;
+	if (typeof element == 'undefined') return element;
+	if (element.innerText) return element.innerText;
+	var s = '';
+	var cn = element.childNodes;
+	for (var i = 0; i < cn.length; i++) {
+		switch (cn[i].nodeType) {
+			case 1:
+				s += sort_getInnerText(cn[i]);
+				break;
+			case 3:
+				s += cn[i].nodeValue;
+				break;
+		}
+	}
+	return s;
+}
+function sort_table(node, sortfn, header_rows, footer_rows) {
+    var arrowNode;
+    for (var ci=0;ci<node.childNodes.length;ci++) {
+        if (node.childNodes[ci].tagName && node.childNodes[ci].tagName.toLowerCase() == 'span') arrowNode = node.childNodes[ci];
+    }
+    var td = node.parentNode;
+    SORT_INDEX = td.cellIndex;
+    var table = sort_getTable(td);
+    var sortnext;
+    if (arrowNode.getAttribute('sortdir') == 'down') {
+        arrow = '&nbsp;&nbsp;&uarr;';
+        SORT_DIR = -1;
+        sortnext = 'up';
+    } else {
+        arrow = '&nbsp;&nbsp;&darr;';
+        SORT_DIR = 1;
+        sortnext = 'down';
+    }
+    var newRows = new Array();
+    for (j=header_rows;j<table.rows.length-footer_rows;j++) { newRows[j-header_rows] = table.rows[j]; }
+    newRows.sort(sortfn);
+    for (i=0;i<newRows.length;i++) {table.tBodies[0].appendChild(newRows[i]);}
+    var spans = document.getElementsByTagName('span');
+    for (var ci=0;ci<spans.length;ci++) {
+        if (spans[ci].className == 'sortarrow') {
+            if (sort_getTable(spans[ci]) == sort_getTable(node)) {
+                spans[ci].innerHTML = '&nbsp;&nbsp;&nbsp;';
+                spans[ci].setAttribute('sortdir','up');
+            }
+        }
+    }
+    arrowNode.innerHTML = arrow;
+    arrowNode.setAttribute('sortdir',sortnext);
+}
+function sort_getTable(el) {
+	if (el == null) return null;
+	else if (el.nodeType == 1 && el.tagName.toLowerCase() == 'table')
+		return el;
+	else
+		return sort_getTable(el.parentNode);
+}
+function sort_cmp_date(c1,c2) {
+    t1 = sort_getInnerText(c1.cells[SORT_INDEX]);
+    t2 = sort_getInnerText(c2.cells[SORT_INDEX]);
+    dt1 = new Date(t1);
+    dt2 = new Date(t2);
+    if (dt1==dt2) return 0;
+    if (dt1<dt2) return -SORT_DIR;
+    return SORT_DIR;
+}
+function sort_cmp_number(c1,c2) {
+    t1 = sort_getInnerText(c1.cells[SORT_INDEX]).replace(/[^0-9.]/g,'');
+    t2 = sort_getInnerText(c2.cells[SORT_INDEX]).replace(/[^0-9.]/g,'');
+    n1 = parseFloat(t1);
+    n2 = parseFloat(t2);
+    if (isNaN(n1)) n1 = Number.MAX_VALUE
+    if (isNaN(n2)) n2 = Number.MAX_VALUE
+    return (n1 - n2)*SORT_DIR;
+}
+function sort_cmp_string(c1,c2) {
+    t1 = sort_getInnerText(c1.cells[SORT_INDEX]).toLowerCase();
+    t2 = sort_getInnerText(c2.cells[SORT_INDEX]).toLowerCase();
+    if (t1==t2) return sort_cmp_casesensitive(c1,c2);
+    if (t1<t2) return -SORT_DIR;
+    return SORT_DIR;
+}
+function sort_cmp_casesensitive(c1,c2) {
+    t1 = sort_getInnerText(c1.cells[SORT_INDEX]);
+    t2 = sort_getInnerText(c2.cells[SORT_INDEX]);
+    if (t1==t2) return 0;
+    if (t2<t2) return -SORT_DIR;
+    return SORT_DIR;
+}
+</script>
+<style type="text/css">
+td#css4 {border-color:black;border-style:Solid;border-width:1pt;border-left-width:0pt;border-right-width:1pt;border-top-width:0pt;border-bottom-width:1pt;background-color:transparent;background-image:none;font-style:normal;font-family:Arial;font-size:10pt;font-weight:normal;text-decoration:none;vertical-align:top;color:red;padding-left:0pt;padding-right:0pt;padding-top:0pt;padding-bottom:0pt;line-height:normal;}
+body#css5 {}
+th#css2 {border-color:black;border-style:Solid;border-width:1pt;border-left-width:0pt;border-right-width:1pt;border-top-width:0pt;border-bottom-width:1pt;background-color:transparent;background-image:none;font-style:normal;font-family:Arial;font-size:10pt;font-weight:bold;text-decoration:none;vertical-align:top;color:black;padding-left:0pt;padding-right:0pt;padding-top:0pt;padding-bottom:0pt;line-height:normal;}
+td#css3 {border-color:black;border-style:Solid;border-width:1pt;border-left-width:0pt;border-right-width:1pt;border-top-width:0pt;border-bottom-width:1pt;background-color:transparent;background-image:none;font-style:normal;font-family:Arial;font-size:10pt;font-weight:normal;text-decoration:none;vertical-align:top;color:blue;padding-left:0pt;padding-right:0pt;padding-top:0pt;padding-bottom:0pt;line-height:normal;}
+table#css1 {border-collapse:collapse;border-color:blue;border-style:Solid;border-width:1pt;background-color:yellow;background-image:none;font-style:normal;font-family:Arial;font-size:10pt;font-weight:normal;text-decoration:none;vertical-align:top;color:black;padding-left:0pt;padding-right:0pt;padding-top:0pt;padding-bottom:0pt;line-height:normal;}
+</style>
+<title>Suppliers List for My Company</title>
+</head>
+<body id="css5"><table>
+<tr><td><div style="POSITION: relative; ">
+<table id="css1" width="1152">
+<thead>
+	<tr><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_number,1,0);return false;">SupplierID<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">CompanyName<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">ContactName<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">ContactTitle<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">Address<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">City<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">Region<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">PostalCode<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">Country<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">Phone<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">Fax<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th><th id="css2" width="96"><a href="#" title="Sort" onclick="sort_table(this,sort_cmp_string,1,0);return false;">HomePage<span class="sortarrow">&nbsp;&nbsp;&nbsp;</span></a></th></tr>
+</thead>
+<tbody>
+	<tr><td id="css3">1</td><td id="css3">Exotic Liquids</td><td id="css3">Charlotte Cooper</td><td id="css3">Purchasing Manager</td><td id="css3">49 Gilbert St.</td><td id="css3">London</td><td id="css3"><br/></td><td id="css3">EC1 4SD</td><td id="css3">UK</td><td id="css3">(171) 555-2222</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">2</td><td id="css4">New Orleans Cajun Delights</td><td id="css4">Shelley Burke</td><td id="css4">Order Administrator</td><td id="css4">P.O. Box 78934</td><td id="css4">New Orleans</td><td id="css4">LA</td><td id="css4">70117</td><td id="css4">USA</td><td id="css4">(100) 555-4822</td><td id="css4"><br/></td><td id="css4">#CAJUN.HTM#</td></tr>
+	<tr><td id="css3">3</td><td id="css3">Grandma Kelly's Homestead</td><td id="css3">Regina Murphy</td><td id="css3">Sales Representative</td><td id="css3">707 Oxford Rd.</td><td id="css3">Ann Arbor</td><td id="css3">MI</td><td id="css3">48104</td><td id="css3">USA</td><td id="css3">(313) 555-5735</td><td id="css3">(313) 555-3349</td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">4</td><td id="css4">Tokyo Traders</td><td id="css4">Yoshi Nagase</td><td id="css4">Marketing Manager</td><td id="css4">9-8 Sekimai Musashino-shi</td><td id="css4">Tokyo</td><td id="css4"><br/></td><td id="css4">100</td><td id="css4">Japan</td><td id="css4">(03) 3555-5011</td><td id="css4"><br/></td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">5</td><td id="css3">Cooperativa de Quesos 'Las Cabras'</td><td id="css3">Antonio del Valle Saavedra</td><td id="css3">Export Administrator</td><td id="css3">Calle del Rosal 4</td><td id="css3">Oviedo</td><td id="css3">Asturias</td><td id="css3">33007</td><td id="css3">Spain</td><td id="css3">(98) 598 76 54</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">6</td><td id="css4">Mayumi's</td><td id="css4">Mayumi Ohno</td><td id="css4">Marketing Representative</td><td id="css4">92 Setsuko Chuo-ku</td><td id="css4">Osaka</td><td id="css4"><br/></td><td id="css4">545</td><td id="css4">Japan</td><td id="css4">(06) 431-7877</td><td id="css4"><br/></td><td id="css4">Mayumi's (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/mayumi.htm#</td></tr>
+	<tr><td id="css3">7</td><td id="css3">Pavlova, Ltd.</td><td id="css3">Ian Devling</td><td id="css3">Marketing Manager</td><td id="css3">74 Rose St. Moonie Ponds</td><td id="css3">Melbourne</td><td id="css3">Victoria</td><td id="css3">3058</td><td id="css3">Australia</td><td id="css3">(03) 444-2343</td><td id="css3">(03) 444-6588</td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">8</td><td id="css4">Specialty Biscuits, Ltd.</td><td id="css4">Peter Wilson</td><td id="css4">Sales Representative</td><td id="css4">29 King's Way</td><td id="css4">Manchester</td><td id="css4"><br/></td><td id="css4">M14 GSD</td><td id="css4">UK</td><td id="css4">(161) 555-4448</td><td id="css4"><br/></td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">9</td><td id="css3">PB Kn&#228;ckebr&#246;d AB</td><td id="css3">Lars Peterson</td><td id="css3">Sales Agent</td><td id="css3">Kaloadagatan 13</td><td id="css3">G&#246;teborg</td><td id="css3"><br/></td><td id="css3">S-345 67</td><td id="css3">Sweden</td><td id="css3">031-987 65 43</td><td id="css3">031-987 65 91</td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">10</td><td id="css4">Refrescos Americanas LTDA</td><td id="css4">Carlos Diaz</td><td id="css4">Marketing Manager</td><td id="css4">Av. das Americanas 12.890</td><td id="css4">Sao Paulo</td><td id="css4"><br/></td><td id="css4">5442</td><td id="css4">Brazil</td><td id="css4">(11) 555 4640</td><td id="css4"><br/></td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">11</td><td id="css3">Heli S&#252;&#223;waren GmbH &amp; Co. KG</td><td id="css3">Petra Winkler</td><td id="css3">Sales Manager</td><td id="css3">Tiergartenstra&#223;e 5</td><td id="css3">Berlin</td><td id="css3"><br/></td><td id="css3">10785</td><td id="css3">Germany</td><td id="css3">(010) 9984510</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">12</td><td id="css4">Plutzer Lebensmittelgro&#223;m&#228;rkte AG</td><td id="css4">Martin Bein</td><td id="css4">International Marketing Mgr.</td><td id="css4">Bogenallee 51</td><td id="css4">Frankfurt</td><td id="css4"><br/></td><td id="css4">60439</td><td id="css4">Germany</td><td id="css4">(069) 992755</td><td id="css4"><br/></td><td id="css4">Plutzer (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/plutzer.htm#</td></tr>
+	<tr><td id="css3">13</td><td id="css3">Nord-Ost-Fisch Handelsgesellschaft mbH</td><td id="css3">Sven Petersen</td><td id="css3">Coordinator Foreign Markets</td><td id="css3">Frahmredder 112a</td><td id="css3">Cuxhaven</td><td id="css3"><br/></td><td id="css3">27478</td><td id="css3">Germany</td><td id="css3">(04721) 8713</td><td id="css3">(04721) 8714</td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">14</td><td id="css4">Formaggi Fortini s.r.l.</td><td id="css4">Elio Rossi</td><td id="css4">Sales Representative</td><td id="css4">Viale Dante, 75</td><td id="css4">Ravenna</td><td id="css4"><br/></td><td id="css4">48100</td><td id="css4">Italy</td><td id="css4">(0544) 60323</td><td id="css4">(0544) 60603</td><td id="css4">#FORMAGGI.HTM#</td></tr>
+	<tr><td id="css3">15</td><td id="css3">Norske Meierier</td><td id="css3">Beate Vileid</td><td id="css3">Marketing Manager</td><td id="css3">Hatlevegen 5</td><td id="css3">Sandvika</td><td id="css3"><br/></td><td id="css3">1320</td><td id="css3">Norway</td><td id="css3">(0)2-953010</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">16</td><td id="css4">Bigfoot Breweries</td><td id="css4">Cheryl Saylor</td><td id="css4">Regional Account Rep.</td><td id="css4">3400 - 8th Avenue Suite 210</td><td id="css4">Bend</td><td id="css4">OR</td><td id="css4">97101</td><td id="css4">USA</td><td id="css4">(503) 555-9931</td><td id="css4"><br/></td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">17</td><td id="css3">Svensk Sj&#246;f&#246;da AB</td><td id="css3">Michael Bj&#246;rn</td><td id="css3">Sales Representative</td><td id="css3">Brovallav&#228;gen 231</td><td id="css3">Stockholm</td><td id="css3"><br/></td><td id="css3">S-123 45</td><td id="css3">Sweden</td><td id="css3">08-123 45 67</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">18</td><td id="css4">Aux joyeux eccl&#233;siastiques</td><td id="css4">Guyl&#232;ne Nodier</td><td id="css4">Sales Manager</td><td id="css4">203, Rue des Francs-Bourgeois</td><td id="css4">Paris</td><td id="css4"><br/></td><td id="css4">75004</td><td id="css4">France</td><td id="css4">(1) 03.83.00.68</td><td id="css4">(1) 03.83.00.62</td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">19</td><td id="css3">New England Seafood Cannery</td><td id="css3">Robb Merchant</td><td id="css3">Wholesale Account Agent</td><td id="css3">Order Processing Dept. 2100 Paul Revere Blvd.</td><td id="css3">Boston</td><td id="css3">MA</td><td id="css3">02134</td><td id="css3">USA</td><td id="css3">(617) 555-3267</td><td id="css3">(617) 555-3389</td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">20</td><td id="css4">Leka Trading</td><td id="css4">Chandra Leka</td><td id="css4">Owner</td><td id="css4">471 Serangoon Loop, Suite #402</td><td id="css4">Singapore</td><td id="css4"><br/></td><td id="css4">0512</td><td id="css4">Singapore</td><td id="css4">555-8787</td><td id="css4"><br/></td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">21</td><td id="css3">Lyngbysild</td><td id="css3">Niels Petersen</td><td id="css3">Sales Manager</td><td id="css3">Lyngbysild Fiskebakken 10</td><td id="css3">Lyngby</td><td id="css3"><br/></td><td id="css3">2800</td><td id="css3">Denmark</td><td id="css3">43844108</td><td id="css3">43844115</td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">22</td><td id="css4">Zaanse Snoepfabriek</td><td id="css4">Dirk Luchte</td><td id="css4">Accounting Manager</td><td id="css4">Verkoop Rijnweg 22</td><td id="css4">Zaandam</td><td id="css4"><br/></td><td id="css4">9999 ZZ</td><td id="css4">Netherlands</td><td id="css4">(12345) 1212</td><td id="css4">(12345) 1210</td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">23</td><td id="css3">Karkki Oy</td><td id="css3">Anne Heikkonen</td><td id="css3">Product Manager</td><td id="css3">Valtakatu 12</td><td id="css3">Lappeenranta</td><td id="css3"><br/></td><td id="css3">53120</td><td id="css3">Finland</td><td id="css3">(953) 10956</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">24</td><td id="css4">G'day, Mate</td><td id="css4">Wendy Mackenzie</td><td id="css4">Sales Representative</td><td id="css4">170 Prince Edward Parade Hunter's Hill</td><td id="css4">Sydney</td><td id="css4">NSW</td><td id="css4">2042</td><td id="css4">Australia</td><td id="css4">(02) 555-5914</td><td id="css4">(02) 555-4873</td><td id="css4">G'day Mate (on the World Wide Web)#http://www.microsoft.com/accessdev/sampleapps/gdaymate.htm#</td></tr>
+	<tr><td id="css3">25</td><td id="css3">Ma Maison</td><td id="css3">Jean-Guy Lauzon</td><td id="css3">Marketing Manager</td><td id="css3">2960 Rue St. Laurent</td><td id="css3">Montr&#233;al</td><td id="css3">Qu&#233;bec</td><td id="css3">H1J 1C3</td><td id="css3">Canada</td><td id="css3">(514) 555-9022</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">26</td><td id="css4">Pasta Buttini s.r.l.</td><td id="css4">Giovanni Giudici</td><td id="css4">Order Administrator</td><td id="css4">Via dei Gelsomini, 153</td><td id="css4">Salerno</td><td id="css4"><br/></td><td id="css4">84100</td><td id="css4">Italy</td><td id="css4">(089) 6547665</td><td id="css4">(089) 6547667</td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">27</td><td id="css3">Escargots Nouveaux</td><td id="css3">Marie Delamare</td><td id="css3">Sales Manager</td><td id="css3">22, rue H. Voiron</td><td id="css3">Montceau</td><td id="css3"><br/></td><td id="css3">71300</td><td id="css3">France</td><td id="css3">85.57.00.07</td><td id="css3"><br/></td><td id="css3"><br/></td></tr>
+	<tr><td id="css4">28</td><td id="css4">Gai p&#226;turage</td><td id="css4">Eliane Noz</td><td id="css4">Sales Representative</td><td id="css4">Bat. B 3, rue des Alpes</td><td id="css4">Annecy</td><td id="css4"><br/></td><td id="css4">74000</td><td id="css4">France</td><td id="css4">38.76.98.06</td><td id="css4">38.76.98.58</td><td id="css4"><br/></td></tr>
+	<tr><td id="css3">29</td><td id="css3">For&#234;ts d'&#233;rables</td><td id="css3">Chantal Goulet</td><td id="css3">Accounting Manager</td><td id="css3">148 rue Chasseur</td><td id="css3">Ste-Hyacinthe</td><td id="css3">Qu&#233;bec</td><td id="css3">J2S 7S8</td><td id="css3">Canada</td><td id="css3">(514) 555-2955</td><td id="css3">(514) 555-2921</td><td id="css3"><br/></td></tr>
+</tbody>
+</table>
+</div></td></tr>
+</table></body></html>
