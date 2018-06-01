@@ -1,165 +1,53 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Wayback Machine</title>
-<script src="//archive.org/includes/analytics.js?v=cf34f82" type="text/javascript"></script>
-<script type="text/javascript">window.addEventListener('DOMContentLoaded',function(){var v=archive_analytics.values;v.service='wb';v.server_name='wwwb-app43.us.archive.org';v.server_ms=2735;archive_analytics.send_pageview({});});</script><link rel="stylesheet" type="text/css" href="/static/css/banner-styles.css?v=1527197507.0" />
-<link rel="stylesheet" type="text/css" href="/static/css/iconochive.css?v=1527197507.0" />
+%PDF-1.5%??
 
-<script src="/static/js/jquery-1.11.1.min.js"></script>
-</head>
-<body style="overflow:hidden;">
-<!-- BEGIN WAYBACK TOOLBAR INSERT -->
-<script type="text/javascript" src="/static/js/timestamp.js?v=1527197507.0" charset="utf-8"></script>
-<script type="text/javascript" src="/static/js/graph-calc.js?v=1527197507.0" charset="utf-8"></script>
-<script type="text/javascript" src="/static/js/auto-complete.js?v=1527197507.0" charset="utf-8"></script>
-<script type="text/javascript" src="/static/js/toolbar.js?v=1527197507.0" charset="utf-8"></script>
+4 0 obj<</Type /Page/Parent 2 0 R/Rotate 0/MediaBox [0 0 375 361]/CropBox [0 0 375 361]/Annots [<</Type /Annot /Subtype /Link /Rect [9.332503 353.773 203.864 322.731] /Border [0 0 0] /A <</S /URI /URI (http://news.yahoo.com/i/1474)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 306.3138 364.1953 281.471] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060725/sc_space/heatvisioninfraredeyesaidshuttlehealthpredictions)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 306.3138 364.1953 281.471] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060725/sc_space/heatvisioninfraredeyesaidshuttlehealthpredictions)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 306.3138 364.1953 281.471] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060725/sc_space/heatvisioninfraredeyesaidshuttlehealthpredictions)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 281.471 364.1953 256.6282] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060724/sc_nm/space_shuttle_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 281.471 364.1953 256.6282] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060724/sc_nm/space_shuttle_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 281.471 364.1953 256.6282] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060724/sc_nm/space_shuttle_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 256.6282 364.1953 231.7854] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060724/sc_space/backatfullstrengthisscrewtakesabreak)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 256.6282 364.1953 231.7854] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060724/sc_space/backatfullstrengthisscrewtakesabreak)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 256.6282 364.1953 231.7854] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060724/sc_space/backatfullstrengthisscrewtakesabreak)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 231.7854 364.1953 206.9426] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060724/ap_on_sc/bezos_spaceport)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 231.7854 364.1953 206.9426] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060724/ap_on_sc/bezos_spaceport)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 231.7854 364.1953 206.9426] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060724/ap_on_sc/bezos_spaceport)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 206.9426 364.1953 182.0998] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060719/sc_space/beyonddiscoveryasoyuzshuttlestationshuffle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 206.9426 364.1953 182.0998] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060719/sc_space/beyonddiscoveryasoyuzshuttlestationshuffle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 206.9426 364.1953 182.0998] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060719/sc_space/beyonddiscoveryasoyuzshuttlestationshuffle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 182.0998 364.1953 157.257] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060719/ap_on_sc/astronauts_return)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 182.0998 364.1953 157.257] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060719/ap_on_sc/astronauts_return)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 182.0998 364.1953 157.257] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060719/ap_on_sc/astronauts_return)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 157.257 364.1953 132.4142] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_go_ot/nasa_porn)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 157.257 364.1953 132.4142] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_go_ot/nasa_porn)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 157.257 364.1953 132.4142] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_go_ot/nasa_porn)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 132.4142 364.1953 107.5713] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060718/sc_space/homeagainsixastronautscelebrateshuttlelanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 132.4142 364.1953 107.5713] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060718/sc_space/homeagainsixastronautscelebrateshuttlelanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 132.4142 364.1953 107.5713] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060718/sc_space/homeagainsixastronautscelebrateshuttlelanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 107.5714 364.1953 82.72854] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/afp/20060718/sc_afp/usspaceshuttle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 107.5714 364.1953 82.72854] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/afp/20060718/sc_afp/usspaceshuttle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 107.5714 364.1953 82.72854] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/afp/20060718/sc_afp/usspaceshuttle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 82.72855 364.1953 57.88573] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/csm/20060718/ts_csm/alanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 82.72855 364.1953 57.88573] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/csm/20060718/ts_csm/alanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 82.72855 364.1953 57.88573] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/csm/20060718/ts_csm/alanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 57.88574 364.1953 33.04293] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_sc/space_shuttle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 57.88574 364.1953 33.04293] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_sc/space_shuttle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 57.88574 364.1953 33.04293] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_sc/space_shuttle)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 33.04294 364.1953 8.200127] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_sc/private_space_station)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 33.04294 364.1953 8.200127] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_sc/private_space_station)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 33.04294 364.1953 8.200127] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/ap/20060718/ap_on_sc/private_space_station)>>>>]/Resources<</Font<</F2 8 0 R/F1 7 0 R>>/ProcSet[/PDF/Text/ImageB]/XObject <</I1 6 0 R >>>>/Contents 5 0 R>>
+endobj
 
-<style type="text/css">
-body {
-  margin-top:0 !important;
-  padding-top:0 !important;
-  /*min-width:800px !important;*/
-}
-.wb-autocomplete-suggestions {
-    text-align: left; cursor: default; border: 1px solid #ccc; border-top: 0; background: #fff; box-shadow: -1px 1px 3px rgba(0,0,0,.1);
-    position: absolute; display: none; z-index: 2147483647; max-height: 254px; overflow: hidden; overflow-y: auto; box-sizing: border-box;
-}
-.wb-autocomplete-suggestion { position: relative; padding: 0 .6em; line-height: 23px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 1.02em; color: #333; }
-.wb-autocomplete-suggestion b { font-weight: bold; }
-.wb-autocomplete-suggestion.selected { background: #f0f0f0; }
-</style>
-<div id="wm-ipp" lang="en" style="display:none;direction:ltr;">
-<div style="position:fixed;left:0;top:0;right:0;">
-<div id="wm-ipp-inside">
-  <div style="position:relative;">
-    <div id="wm-logo" style="float:left;width:130px;padding-top:10px;">
-      <a href="/web/" title="Wayback Machine home page"><img src="/static/images/toolbar/wayback-toolbar-logo.png" alt="Wayback Machine" width="110" height="39" border="0" /></a>
-    </div>
-    <div class="r" style="float:right;">
-      <div id="wm-btns" style="text-align:right;height:25px;">
-                  <div id="wm-save-snapshot-success">success</div>
-          <div id="wm-save-snapshot-fail">fail</div>
-          <a href="#"
-             onclick="__wm.saveSnapshot('http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf', '20120526154641')"
-             title="Share via My Web Archive"
-             id="wm-save-snapshot-open"
-          >
-            <span class="iconochive-web"></span>
-          </a>
-          <a href="https://archive.org/account/login.php"
-             title="Sign In"
-             id="wm-sign-in"
-          >
-            <span class="iconochive-person"></span>
-          </a>
-          <span id="wm-save-snapshot-in-progress" class="iconochive-web"></span>
-        	<a href="http://faq.web.archive.org/" title="Get some help using the Wayback Machine" style="top:-6px;"><span class="iconochive-question" style="color:rgb(87,186,244);font-size:160%;"></span></a>
-	<a id="wm-tb-close" href="#close" onclick="__wm.h(event);return false;" style="top:-2px;" title="Close the toolbar"><span class="iconochive-remove-circle" style="color:#888888;font-size:240%;"></span></a>
-      </div>
-      <div id="wm-share" style="text-align:right;">
-	<a href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=https://web.archive.org/web/20120526154641/http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf', '', 'height=400,width=600'); return false;" title="Share on Facebook" style="margin-right:5px;" target="_blank"><span class="iconochive-facebook" style="color:#3b5998;font-size:160%;"></span></a>
-	<a href="#" onclick="window.open('https://twitter.com/intent/tweet?text=https://web.archive.org/web/20120526154641/http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf&amp;via=internetarchive', '', 'height=400,width=600'); return false;" title="Share on Twitter" style="margin-right:5px;" target="_blank"><span class="iconochive-twitter" style="color:#1dcaff;font-size:160%;"></span></a>
-      </div>
-    </div>
-    <table class="c" style="">
-      <tbody>
-	<tr>
-	  <td class="u" colspan="2">
-	    <form target="_top" method="get" action="/web/submit" name="wmtb" id="wmtb"><input type="text" name="url" id="wmtbURL" value="http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf" onfocus="this.focus();this.select();" /><input type="hidden" name="type" value="replay" /><input type="hidden" name="date" value="20120526154641" /><input type="submit" value="Go" /></form>
-	  </td>
-	  <td class="n" rowspan="2" style="width:110px;">
-	    <table>
-	      <tbody>
-		<!-- NEXT/PREV MONTH NAV AND MONTH INDICATOR -->
-		<tr class="m">
-		  <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20120113030755/http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf" title="13 Jan 2012"><strong>Jan</strong></a></td>
-		  <td class="c" id="displayMonthEl" title="You are here: 15:46:41 May 26, 2012">MAY</td>
-		  <td class="f" nowrap="nowrap">Jun</td>
-		</tr>
-		<!-- NEXT/PREV CAPTURE NAV AND DAY OF MONTH INDICATOR -->
-		<tr class="d">
-		  <td class="b" nowrap="nowrap"><a href="https://web.archive.org/web/20120113030755/http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf" title="03:07:55 Jan 13, 2012"><img src="/static/images/toolbar/wm_tb_prv_on.png" alt="Previous capture" width="14" height="16" border="0" /></a></td>
-		  <td class="c" id="displayDayEl" style="width:34px;font-size:24px;white-space:nowrap;" title="You are here: 15:46:41 May 26, 2012">26</td>
-		  <td class="f" nowrap="nowrap"><img src="/static/images/toolbar/wm_tb_nxt_off.png" alt="Next capture" width="14" height="16" border="0" /></td>
-		</tr>
-		<!-- NEXT/PREV YEAR NAV AND YEAR INDICATOR -->
-		<tr class="y">
-		  <td class="b" nowrap="nowrap">2011</td>
-		  <td class="c" id="displayYearEl" title="You are here: 15:46:41 May 26, 2012">2012</td>
-		  <td class="f" nowrap="nowrap">2013</td>
-		</tr>
-	      </tbody>
-	    </table>
-	  </td>
-	</tr>
-	<tr>
-	  <td class="s">
-	    	    <div id="wm-nav-captures">
-	      	      <a class="t" href="/web/20120526154641*/http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf" title="See a list of every capture for this URL">2 captures</a>
-	      <div class="r" title="Timespan for captures of this URL">13 Jan 2012 - 26 May 2012</div>
-	      </div>
-	  </td>
-	  <td class="k">
-	    <a href="" id="wm-graph-anchor">
-	      <div id="wm-ipp-sparkline" title="Explore captures for this URL" style="position: relative">
-		<canvas id="wm-sparkline-canvas" width="575" height="27" border="0"></canvas>
-	      </div>
-	    </a>
-	  </td>
-	</tr>
-      </tbody>
-    </table>
-    <div style="position:absolute;bottom:0;right:2px;text-align:right;">
-      <a id="wm-expand" class="wm-btn wm-closed" href="#expand" onclick="__wm.ex(event);return false;"><span id="wm-expand-icon" class="iconochive-down-solid"></span> <span style="font-size:80%">About this capture</span></a>
-    </div>
-  </div>
-    <div id="wm-capinfo" style="border-top:1px solid #777;display:none; overflow: hidden">
-            <div style="background-color:#666;color:#fff;font-weight:bold;text-align:center">COLLECTED BY</div>
-    <div style="padding:3px;position:relative" id="wm-collected-by-content">
-            <div style="display:inline-block;vertical-align:top;width:50%;">
-			<span class="c-logo" style="background-image:url(https://archive.org/services/img/alexacrawls);"></span>
-		Organization: <a style="color:#33f;" href="https://archive.org/details/alexacrawls" target="_new"><span class="wm-title">Alexa Crawls</span></a>
-		<div style="max-height:75px;overflow:hidden;position:relative;">
-	  <div style="position:absolute;top:0;left:0;width:100%;height:75px;background:linear-gradient(to bottom,rgba(255,255,255,0) 0%,rgba(255,255,255,0) 90%,rgba(255,255,255,255) 100%);"></div>
-	  Starting in 1996, <a href="http://www.alexa.com/">Alexa Internet</a> has been donating their crawl data to the Internet Archive.  Flowing in every day, these data are added to the <a href="http://web.archive.org/">Wayback Machine</a> after an embargo period.
-	</div>
-	      </div>
-      <div style="display:inline-block;vertical-align:top;width:49%;">
-			<span class="c-logo" style="background-image:url(https://archive.org/services/img/alexacrawls)"></span>
-		<div>Collection: <a style="color:#33f;" href="https://archive.org/details/alexacrawls" target="_new"><span class="wm-title">Alexa Crawls</span></a></div>
-		<div style="max-height:75px;overflow:hidden;position:relative;">
-	  <div style="position:absolute;top:0;left:0;width:100%;height:75px;background:linear-gradient(to bottom,rgba(255,255,255,0) 0%,rgba(255,255,255,0) 90%,rgba(255,255,255,255) 100%);"></div>
-	  Starting in 1996, <a href="http://www.alexa.com/">Alexa Internet</a> has been donating their crawl data to the Internet Archive.  Flowing in every day, these data are added to the <a href="http://web.archive.org/">Wayback Machine</a> after an embargo period.
-	</div>
-	      </div>
-    </div>
-    <div style="background-color:#666;color:#fff;font-weight:bold;text-align:center" title="Timestamps for the elements of this page">TIMESTAMPS</div>
-    <div>
-      <div id="wm-capresources" style="margin:0 5px 5px 5px;max-height:250px;overflow-y:scroll !important"></div>
-      <div id="wm-capresources-loading" style="text-align:left;margin:0 20px 5px 5px;display:none"><img src="/static/images/loading.gif" alt="loading" /></div>
-    </div>
-  </div></div></div></div><script type="text/javascript">
-__wm.bt(575,27,25,2,"web","http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf","2012-05-26",1996);
-</script>
-<!-- END WAYBACK TOOLBAR INSERT --><iframe id="playback" src="https://web.archive.org/web/20120526154641if_/http://www.fyireporting.com:80/helpv4/pdfs/RssShort.pdf" frameborder="0" style="position:absolute;top:65px;left:0;width:100%;">
-</iframe>
-<script type="text/javascript">
-var margin_top = 65;
-function fitPlayback() {
-  $('#playback').css({
-    height: (window.innerHeight - margin_top) + 'px',
-    top: margin_top
-  });
-}
-fitPlayback();
-$(window).on('resize', function() {
-  fitPlayback(); 
-});
-$('#wm-tb-close').click(function(){
-  margin_top = 0;
-  fitPlayback();
-});
-</script>
-</body>
-</html>
+5 0 obj<< /Filter /FlateDecode /Length 1641>>streamxœµZ]sÓ8}3ü‡»OÀ¨ú°,»oi¡3ÀtIf™eD¢$^»ØP~ı*±-9q–ÄvÕÎtÚ[éøœ+ß+;}‘ĞCœX3‚°GBBÄå˜£	F`¶.Şx™şmçaä‹ 0
+<¡†˜Â‡ß³åˆè¿	Åö#, "BÄÃí/…"ğ	dj´¨€Ï!yüèjzqC€`˜.Fx§`ÿz¢!õ`:‡ÑÓ¿ä*Mƒ÷ê{~	“;9S0YmŠ"VÏ`úïèÕ´»°#ó É”!„Şqagÿ…0*ˆÎCÈ„‰Ê/(Æ>x—„^RnßíK2¡A À8C,`¨§%éèŞ…iãÂd'”¢ 3á+æ»¿V²€?£<J“Kx“,2™©9¼ºW9Œ£y]ĞÃâb·úŸÑ¬Ğƒs8 ß«kéLÿışmŞ¼$//¹Q#ÒÀÆâÑäÁ%M‰ ¿>=Ü¯_¡Yº†x}S“Y¤’™ÚF>=ë¢%0Zˆ¦ÇE(lÌ…ÑÔÒ…¨°D[±Ñ-
+èÖög¯eåõˆù"!g6v>^{n¯NÖ0z­Ü÷€«§şšœÍ}äÓ€Xå{·ÈïÕòİİ-¯ü—)9´1iãÍr“ËM2[u²¡À•&­GWAMÈ‰&¿¡©4áµ)T–w3œ_³Ö<<Îõ¶9aÍ¬»Ğä&¹‡!gÛï\«C«ó4ˆ\;í}àê¹'è™ñºÃ÷ú/±WïÖøJÎ¾€.‚7›8†I‘©dY¬Ã›É®3õ¦ò‹.†®´¿t²›.u•.ŠuS†ıĞÆœèbM]\ö˜cËs)†6ÅtaJ-ÓVÌáö<ÛŒÇğêlã×Î~¼zî	~f¼.¼¡§;Öş+]ïVú¥*dç Ö*[*H¸R?ÓüIYïÒ¬€»Xvì?)®%İª…\÷Ù&æDiJ*8¾íf8b83†ˆîÚsÂ79waŠmv[1‡ğlÃÃ«³5Œ_;û}ğê¹'øÕãI@Ã ÷J“°/ëŸºO“9¼ŒòYúMe÷—0†Iz¿ùù¢:ü½˜r{äÛİŒvØÛF³Ò¶»¡cÊmÌ‰¶ ©íakàîŞQŠ15ĞÄœˆM1]˜
+Ë´s¸EÏ¶ä<“­aüÚÙïgæàgÆs(ºÂŞ-tıĞe¶m?3Ul2]îŠ^§úÜ§}Øi#Zñ(¢à6æBˆßÒ«ğßP6…ÏÄ\PæMÊ]ˆr›ÛVÌá¦;×dGñªd£×Ê}¸jê¯É™ÑŒ"Oïàş«ì•Ø»E¾I3İ]Âûñdk™È¥şã.VrC”€î1˜É¼[¡ÓgÊR	B$ôåLÈ‰ÖÓÏf¬&l]Æ¦Â]hR“×Ã³Mw¶Á ÕyD®ö>põÜôÌx,tKCØ€%®ÀËéZÁx)£ä&ÑçE–&rSäp­bõ9“…yyoe2’e'ÃéSc%²y3s"4å=pgIŒÛY—bpSL¦Ø2mÅîÒ³=y¯Ì–7ßaöûáÕsOğ«Çë¢+èçha¹Sx¹Ò£bezOòª½|^ÖÂ\Û>3Sùf½}ç°ÜÄ23ï q´\¼èƒfyqmÒ€!ì³FÌ…Ú`OmUoºUÆÀ’Ö7İ’ÀÆ\{¤;0–i;æpsmÆ#xU¶†ò;Ì~/<3÷¿z¼.ĞAÀEÿÛ®¨ÁË6TæÚoÚ~2K7‰n>åJ÷ »w|ÖsJ{²Ë– FÒöPÙ¸Ğãïé)í6])¸^eQ^D2ª"Â»4‰Š4ëdD¿¡ÅcH„ŒØ˜9|ON¦¼Á´s¸1Ï5â1¼*[Ş@~‡Ùï…gæàW×GìÑ°ÿJ{5xùÀeï]»)ÏË'0±nN!—ßwq¢>ıÕšˆ®}~H©¹ĞÄö4õ:2ËÙœ
+™KÎts§OØì¶bwà¹;†Wek(¿Ãì÷Â3sOğ3Gc}ˆğrº/?â²m7Õ;•Ek•Û×|Q²ˆe!?kî^õÍ2¹(º½å3’oùJ"{’ú=…±œíc—œ+Ãöø8Y=q}$æpıq²#xe¶ØPƒd¿™ûÿüş¼m¸endstreamendobj
+9 0 obj<</Type /Page/Parent 2 0 R/Rotate 0/MediaBox [0 0 375 361]/CropBox [0 0 375 361]/Annots [<</Type /Annot /Subtype /Link /Rect [10.81205 341.7944 364.1953 316.9516] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060717/sc_nm/space_shuttle_risks_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 341.7944 364.1953 316.9516] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060717/sc_nm/space_shuttle_risks_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 341.7944 364.1953 316.9516] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060717/sc_nm/space_shuttle_risks_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 316.9516 364.1953 292.1088] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/fornasaalongroadaheadafterdiscoveryssuccess)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 316.9516 364.1953 292.1088] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/fornasaalongroadaheadafterdiscoveryssuccess)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 316.9516 364.1953 292.1088] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/fornasaalongroadaheadafterdiscoveryssuccess)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 292.1088 364.1953 267.266] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/landingdayspaceshuttlediscoveryreturnstoearth)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 292.1088 364.1953 267.266] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/landingdayspaceshuttlediscoveryreturnstoearth)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 292.1088 364.1953 267.266] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/landingdayspaceshuttlediscoveryreturnstoearth)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 267.266 364.1953 242.4232] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/spaceshuttlediscoverytolandtoday)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 267.266 364.1953 242.4232] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/spaceshuttlediscoverytolandtoday)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 267.266 364.1953 242.4232] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060717/sc_space/spaceshuttlediscoverytolandtoday)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 242.4231 364.1953 217.5803] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060716/sc_space/discoverysshuttleastronautssetformondaylanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 242.4231 364.1953 217.5803] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060716/sc_space/discoverysshuttleastronautssetformondaylanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 242.4231 364.1953 217.5803] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060716/sc_space/discoverysshuttleastronautssetformondaylanding)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 217.5803 364.1953 192.7375] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060716/sc_space/nasaclearsdiscoverysleftwingforlandingrestofshuttletofollow)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 217.5803 364.1953 192.7375] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060716/sc_space/nasaclearsdiscoverysleftwingforlandingrestofshuttletofollow)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 217.5803 364.1953 192.7375] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060716/sc_space/nasaclearsdiscoverysleftwingforlandingrestofshuttletofollow)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 192.7375 364.1953 167.8947] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060716/sc_nm/space_shuttle_environment_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 192.7375 364.1953 167.8947] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060716/sc_nm/space_shuttle_environment_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 192.7375 364.1953 167.8947] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/nm/20060716/sc_nm/space_shuttle_environment_dc)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 167.8947 364.1953 143.0519] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060715/sc_space/castingoffshuttlediscoveryundocksfromspacestation)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 167.8947 364.1953 143.0519] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060715/sc_space/castingoffshuttlediscoveryundocksfromspacestation)>>>><</Type /Annot /Subtype /Link /Rect [10.81205 167.8947 364.1953 143.0519] /Border [0 0 0] /A <</S /URI /URI (http://us.rd.yahoo.com/dailynews/rss/nasashuttle/*http://news.yahoo.com/s/space/20060715/sc_space/castingoffshuttlediscoveryundocksfromspacestation)>>>>]/Resources<</Font<</F2 8 0 R/F1 7 0 R>>/ProcSet[/PDF/Text]>>/Contents 10 0 R>>
+endobj
+
+10 0 obj<< /Filter /FlateDecode /Length 1205>>streamxœµY]o£8}ÎHóî>íTª\bÜ·L§]­Ô™m²ªVÛ}@Ä4ÌPè iÕ¿†‚!%;	Z	¥·öñ9÷Ş#Ûäı»3ŒéF.—æ©0…›ßvÓû1Š0NTœ‘
+	Å\ )é:R=fÎ
+àÃ†Ã-Äïß}\] –ÁCñ»½CR2X®`öáoo$¿ÀıœÃâÑó5,Ö›<ô	,¿Í.—Õò=t)Œ8n›¨YĞU|·®ƒ†ÿD•Ä¤A±m]òŒŠ3Š±üœĞsêÀ×ÏÛŠš|)A`‚!æ2
+”IÔİ^˜¶&¥PŠ\Ì$Æ*æåÊUú ³ï<ê4³üô“á9Ì×E(Ğ~‘¯ÂøŞĞ‚çj	“àş5ŸVí•ğëJ&o¦ú˜Ğ&ÍÇ—FÛÒÀüÜ}¸Ñ›Ü¨º;éCœZâ†	ÂTÕÆ&!NÚÄû0%MŠ;±Ó¹´hüæÙÂëØõaÆˆ¬‰×ÛÆ«³5_7ûCğê¹{øÕã©¢ˆ`×^i\—•¾JRø2_ÌOÁƒëÄ¸ë&ñV0_ëâ˜¾…Oaæ'O:}ù5ƒÅÆ÷u–õ² µ>Ê]ÄMşšØú¨jë{µàâëüâùÉœÁuø¤~¨c_‘^¶¤ÊŠ!†J6±IÄ¸m1}˜ºÓNlÂ6=Ø–;ğl¶Æñëf »‡ŸïHDgD¡+ì²Ğ×ÕV÷É{ysÊhì7:ß¤qy—^j6Ê^íAjy”)s À¬‰M!O¶åÙ”ÒjiL)'Ôâ´µô!ê4D;±	{ôPOîÄ«’5^'÷Càª©?'gGsŠ8edx•Å+öëõ,h¬WX–ÉÊ{éå?áTbŠÓ»ÂÂ±¡IÄğ–˜#»[%Ö||B%¬¥¤Mfi¾MÖ‹ûnZ§QäºiWÏİCÏ'	“á%®ÀËo?+Î³<Mbo“›Î!0gØÏI\XğºÿÑ¬Tëk¶Â:6‰>ÚÖwd7R+¦±#Ri‹éÃ”4L;±	Ûô`SîÂ«³5_7ûCğê¹{øÕã‰Ù%“bx¥q^Vº¸3ÂE¤½4Ûº!^ë ‡ÛÂ‚…++;š³j–CX›ó*‰¢ä¹—SÍÍµ–l>òâm•M!™¨¶äã:•(+Æ:ÕÆ&ã¶Åôaê6L;±	;÷`§îÀ³ÙÇ¯›ıxvî~v¼Ù¿]ÅåˆJWàe¥oÃh…†lí¥:+ßö@ämbY˜kèÕ
+¤–B¸BØ¡n›DŠlKş>•HKÜ¾Oµ±Iˆ;mâ}˜:MŠ;±	»ïP·íÄ«³5_7ûCğê¹{øÙñœ!,ˆ^iQ—•¾ğ²¼Øış‚óÆ¿âUâÏ HÍRİ*s/“¸—ÍU±ÒH…@Ê¡´‰M¢‘·5y#äVL³ò)Å°¶˜>LYÃ´›°U¶æ.¼:[ãøu³?¯»‡FcişG…É²2;²p‘ân€¨©¸û¦Ò)%(åo¿¿­`Ì}+Y½3¸H_Òğ~›öïN üÎ³úV÷÷ØG0"(df•L§Oz…š&ùj©i™endstreamendobj
+1 0 obj<</Type /Catalog/Pages 2 0 R>>	endobj	
+2 0 obj<</Count 2/Kids [ 4 0 R 9 0 R ]>> endobj	
+8 0 obj<</Type/Font/Name /F2/BaseFont/Helvetica/Subtype/Type1/Encoding /WinAnsiEncoding>>	endobj	
+7 0 obj<</Type/Font/Name /F1/BaseFont/Helvetica-Bold/Subtype/Type1/Encoding /WinAnsiEncoding>>	endobj	
+6 0 obj<</Type/XObject/Subtype /Image /Width 142 /Height 18 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Length 1816 /Filter /DCTDecode >>
+stream
+ÿØÿà JFIF  ` `  ÿÛ C 		
+ $.' ",#(7),01444'9=82<.342ÿÛ C			2!!22222222222222222222222222222222222222222222222222ÿÀ   " ÿÄ           	
+ÿÄ µ   } !1AQa"q2‘¡#B±ÁRÑğ$3br‚	
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyzƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚáâãäåæçèéêñòóôõö÷øùúÿÄ        	
+ÿÄ µ  w !1AQaq"2B‘¡±Á	#3RğbrÑ
+$4á%ñ&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz‚ƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚâãäåæçèéêòóôõö÷øùúÿÚ   ? õxgTÔfšïLñı”Ì£lÿ u1Æ9Ç½qÔµ9<VöŞ¹¨Ã{-epÑÍê§=ûŒu¯[¯ø´lVşÂúÆxşÜC,ƒv¡8èG"±¨¹}ä}QQâÓÀÍ|KIY]4¿&i_ø÷Ä°øš]O²ÓµÃa>Ï½°?Ú9 ßµki_¡†i4ÿ yvš¢Ïåmâ‘Î1Ûù;Õ_Ï¡øCÁQjF×7SF¯pĞ2C!±ÊŒñ\Ë§·Œ&»µùu(PÉ30ÇÈ3Á\àv&¥ÊQÖæÔ°Ø|KppåKİ‹ÚR–»èì¿.ç¤x«ÆúŸ†58íßDŠh.ó°¾gL‚6ü¸$uâ—[×|A†V‹ìZuÍ¸fÎVYËğUÔş˜®WÅóê9’Âm'G’îÆÛæó"•[~à¤©Ê‘ŒSj¾µ—Ãbm;ÀóÁ1hö›‚ZÙ±»hr“½¿¯ÀŠt0´Õh’•ıíŸWºrÓMôßÏCVßâÆ“ Ú\ë~Uåõú‰mm¬£!‚ì÷Ï¥]8Ö­bû^©á+»[ËÌ²‡d_R¸ËÚxg_EÑõ¨t™î”«–—œ2¡Æq[Zæ½âsKŸJ²ğ¥İ¼—(cygpTğqMJVêL¨aœ£eŸÄÜ­mz$Òµ¶²wüñÄ¹5-'Â±EssvŠë3ô¹ Ø’zUŸìßˆv°¦×ì'tRÆİ O2åYğü:Ôt‹='PÒn":Õ’Ÿ5$?»—$’íÄ{Š½y¨|@Ôm¤³ƒB´²yÖ¸k€ÁGBEı«ü…)aÒ‚Â¸r¯‹™+Şşjö¶Ü¿™ÆøÏÅgÄÒï3ÜE2#tmªx>†½_JhŞ·72Iq%­ù›,Ä.O&¼öëÁ–š§ê^]<×¾|÷vË”Fãå#®Ü¿ZôYnWWÒoí­‰ñœ‚üéÓº~öæYju(B{‘r|´ş¦M·´û½ÏT·‚Wİ%«Ãc›Û¿·>1º]^ÿ O±Ğ//M“*I$rF£$d}â+O _%Ÿ‡æµ1Åun-×P€>_/£{°éî)ÚŸ…u'ñ>©ıi¨Åq"</-ëBS
+Aî+cÃ:“âˆ"Ô¯ì®­¥·{;5¼,ÄèAÎ=Áªv¾8µ½ÑtËø-&i5±h–û†ålœ“Û Õ_xZû^—LšĞ¤/·ì÷Ë¿¬†e¾¥°ğÅ§åÔrƒItöÑ÷guUcÜùĞÈ<`÷š¬ÖÖz5åÍ¬7&ÖK¨Êá\p~\ç ÷®¼ëTğ®µ{¯5Í®Ÿea9¸Ş5;[–RcÏGø›è´ Wk:^ı¹}şkÌìÔ¯¯ÒŠ+
+İc(ø§ò7|imm®Ü-âˆ´>ZÏ>ÕÜjöv×va.má™CˆøÑET?†aŒÿ |×B-ÎÖÍ&[[h`V °Š0 Ÿ|V­UÇcŠ¯ÆÂŠ(ª3
+(¢€µOO&ÚŠ¿¼=(¢¥î¡ü9|‹”QEQˆQE QEÿÙendstream
+endobj
+
+3 0 obj<</ModDate(D:20060725041313-04'00')/CreationDate(D:20060725041313-04'00')/Title(RssShort)/Creator(fyiReporting Software, LLC)/Author()/Subject (RSS Reporting)/Producer(fyiReporting Software, LLC)/Company()>>	endobj	
+xref 0 11
+0000000000 65535 f
+0000017966 00000 n
+0000018013 00000 n
+0000020248 00000 n
+0000000014 00000 n
+0000008768 00000 n
+0000018266 00000 n
+0000018162 00000 n
+0000018063 00000 n
+0000010481 00000 n
+0000016688 00000 n
+trailer
+<</Size 11/Root 1 0 R /Info 3 0 R>>
+startxref
+20472
+%%EOF
