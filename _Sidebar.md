@@ -31,3 +31,6 @@
     * [[Code Examples|Code Examples]]
     * [[RDL Examples|RDL Examples]]
 * [[RdlViewer|RdlViewer]]
+* [[Desktop Server|DesktopServer]]
+* [[Command Line Utility|CmdLine]]
+
